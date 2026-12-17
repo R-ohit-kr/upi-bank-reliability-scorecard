@@ -113,7 +113,7 @@ more than the median.
 **Power BI model**: star schema with `fact_remitter_monthly` in the centre, `dim_bank` and
 `dim_month` (marked as the date table) as dimensions, and the Python outputs (scorecard, tiers,
 spikes, forecast) linked to the dimensions, all single-direction. `dim_month` also holds the 3
-forecast months, so actual and forecast volume share one time axis. The 19 DAX measures sit in one
+forecast months, so actual and forecast volume share one time axis. The 26 DAX measures sit in one
 `_Measures` table, in folders Volume, Reliability, Growth and Ranking. Every one was checked against
 the Python results: for example, TD % Weighted gives 1.07% (Jan 2022) and 0.27% (Nov 2026), and
 `Rank by Reliability` (RANKX) matches the Python rank for all 48 banks. Wallets and card issuers
