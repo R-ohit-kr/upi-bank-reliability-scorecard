@@ -1,0 +1,64 @@
+bank_id,bank_name,bank_type,first_month,last_month,months_in_top50,is_active
+1,AU Small Finance Bank,Small finance,2022-01-01,2026-11-01,59,True
+2,Airtel Payments Bank,Payments bank,2022-01-01,2026-11-01,59,True
+3,Andhra Pradesh Grameena Bank,Regional rural,2025-11-01,2025-12-01,2,False
+4,Andhra Pradesh Grameena Vikas Bank,Regional rural,2022-01-01,2024-12-01,36,False
+5,Andhra Pragathi Grameena Bank,Regional rural,2022-01-01,2025-09-01,40,False
+6,Axis Bank,Private,2022-01-01,2026-11-01,59,True
+7,Bandhan Bank,Private,2022-01-01,2026-11-01,59,True
+8,Bank of Baroda,Public sector,2022-01-01,2026-11-01,59,True
+9,Bank of India,Public sector,2022-01-01,2026-11-01,59,True
+10,Bank of Maharashtra,Public sector,2022-01-01,2026-11-01,59,True
+11,Baroda Rajasthan Kshetriya Gramin Bank,Regional rural,2022-01-01,2023-02-01,12,False
+12,Baroda U.P. Bank,Regional rural,2022-08-01,2026-11-01,48,True
+13,Canara Bank,Public sector,2022-01-01,2026-11-01,59,True
+14,Central Bank of India,Public sector,2022-01-01,2026-11-01,59,True
+15,Chaitanya Godavari Grameena Bank,Regional rural,2026-01-01,2026-11-01,11,True
+16,Citibank,Foreign,2022-01-01,2024-05-01,29,False
+17,City Union Bank,Private,2022-01-01,2026-11-01,59,True
+18,DBS Bank India,Foreign,2022-01-01,2026-11-01,59,True
+19,ESAF Small Finance Bank,Small finance,2022-01-01,2026-11-01,59,True
+20,Equitas Small Finance Bank,Small finance,2022-01-01,2026-11-01,59,True
+21,Federal Bank,Private,2022-01-01,2026-11-01,59,True
+22,Fincare Small Finance Bank,Small finance,2023-03-01,2024-06-01,12,False
+23,Fino Payments Bank,Payments bank,2022-01-01,2026-11-01,59,True
+24,HDFC Bank,Private,2022-01-01,2026-11-01,59,True
+25,HDFC Bank Credit Card,Non-bank (PPI / card),2023-12-01,2024-06-01,2,False
+26,ICICI Bank,Private,2022-01-01,2026-11-01,59,True
+27,IDBI Bank,Private,2022-01-01,2026-11-01,59,True
+28,IDFC FIRST Bank,Private,2022-01-01,2026-11-01,59,True
+29,India Post Payments Bank,Payments bank,2022-01-01,2026-11-01,59,True
+30,Indian Bank,Public sector,2022-01-01,2026-11-01,59,True
+31,Indian Overseas Bank,Public sector,2022-01-01,2026-11-01,59,True
+32,IndusInd Bank,Private,2022-01-01,2026-11-01,59,True
+33,Jammu & Kashmir Bank,Private,2022-01-01,2026-11-01,59,True
+34,Jio Payments Bank,Payments bank,2024-06-01,2026-11-01,30,True
+35,Karnataka Bank,Private,2022-01-01,2026-11-01,59,True
+36,Karnataka Gramin Bank,Regional rural,2022-01-01,2026-11-01,59,True
+37,Karnataka Vikas Grameena Bank,Regional rural,2022-02-01,2022-07-01,6,False
+38,Karur Vysya Bank,Private,2022-01-01,2026-11-01,59,True
+39,Kerala Gramin Bank,Regional rural,2022-01-01,2026-11-01,59,True
+40,Kotak Mahindra Bank,Private,2022-01-01,2026-11-01,59,True
+41,Maharashtra Gramin Bank,Regional rural,2022-01-01,2026-11-01,59,True
+42,NSDL Payments Bank,Payments bank,2024-08-01,2026-11-01,28,True
+43,One MobiKwik Systems,Non-bank (PPI / card),2026-01-01,2026-11-01,9,True
+44,Paytm Payments Bank,Payments bank,2022-01-01,2024-03-01,27,False
+45,Punjab National Bank,Public sector,2022-01-01,2026-11-01,59,True
+46,Punjab and Sind Bank,Public sector,2022-01-01,2026-11-01,59,True
+47,RBL Bank,Private,2022-01-01,2026-04-01,50,False
+48,Rajasthan Gramin Bank,Regional rural,2025-10-01,2025-12-01,3,False
+49,Rajasthan Marudhara Gramin Bank,Regional rural,2022-01-01,2026-11-01,56,True
+50,Saraswat Co-operative Bank,Co-operative,2022-01-01,2026-11-01,59,True
+51,Sarva Haryana Gramin Bank,Regional rural,2022-01-01,2026-11-01,57,True
+52,South Indian Bank,Private,2022-01-01,2026-11-01,59,True
+53,Standard Chartered Bank,Foreign,2022-01-01,2025-10-01,44,False
+54,State Bank of India,Public sector,2022-01-01,2026-11-01,59,True
+55,Tamilnad Mercantile Bank,Private,2022-01-01,2026-11-01,59,True
+56,Telangana Grameena Bank,Regional rural,2022-01-01,2026-11-01,26,True
+57,Tri O Tech Solutions,Non-bank (PPI / card),2023-06-01,2026-11-01,42,True
+58,UCO Bank,Public sector,2022-01-01,2026-11-01,59,True
+59,Ujjivan Small Finance Bank,Small finance,2022-01-01,2026-11-01,59,True
+60,Union Bank of India,Public sector,2022-01-01,2026-11-01,59,True
+61,Uttar Pradesh Gramin Bank,Regional rural,2025-10-01,2025-12-01,3,False
+62,Yes Bank,Private,2022-01-01,2026-11-01,59,True
+63,slice Small Finance Bank,Small finance,2025-08-01,2026-11-01,16,True

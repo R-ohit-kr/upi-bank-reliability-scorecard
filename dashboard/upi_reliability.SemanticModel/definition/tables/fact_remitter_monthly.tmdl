@@ -1,0 +1,111 @@
+/// One row per bank per month: NPCI UPI Top 50 remitter-bank statistics, Jan 2022 to Nov 2026.
+table fact_remitter_monthly
+	lineageTag: 74b5e963-92fe-4600-bb40-84a6230e092b
+
+	column month_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: fcbbcdf2-ca2f-4596-ac07-aa161eafe889
+		sourceColumn: month_date
+
+	column bank_id
+		dataType: int64
+		isHidden
+		lineageTag: b340e2e0-459d-4f8c-91e6-6cc65db3262b
+		summarizeBy: none
+		sourceColumn: bank_id
+
+	column rank_in_month
+		dataType: int64
+		lineageTag: bf9525f4-2559-47b8-b63c-502b1783c884
+		summarizeBy: none
+		sourceColumn: rank_in_month
+
+	column total_volume_mn
+		dataType: double
+		formatString: #,0.0
+		lineageTag: b4b8ef41-bb6e-4dba-b089-e720afbe8a91
+		sourceColumn: total_volume_mn
+
+	column approved_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 207d2977-7ce8-497e-a2c4-f05497f410b1
+		summarizeBy: none
+		sourceColumn: approved_pct
+
+	column bd_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 799f1dd5-f164-4b50-a0d8-a81e63dc4b28
+		summarizeBy: none
+		sourceColumn: bd_pct
+
+	column td_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 2314ba89-8356-4481-85a1-d494b7630963
+		summarizeBy: none
+		sourceColumn: td_pct
+
+	column debit_reversal_mn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5c873a97-6536-44f9-a439-5247df67b37c
+		sourceColumn: debit_reversal_mn
+
+	column debit_reversal_success_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3641e92a-b183-4800-85c9-272366ed9d96
+		summarizeBy: none
+		sourceColumn: debit_reversal_success_pct
+
+	column dr_success_suspect
+		dataType: boolean
+		lineageTag: 9a16ffe0-d342-4072-a72b-ef0bb331bc7d
+		sourceColumn: dr_success_suspect
+
+	column udir_auto_update_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 5e8e69b5-77d5-453c-ace0-60337778961b
+		summarizeBy: none
+		sourceColumn: udir_auto_update_pct
+
+	column udir_refund_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 12203c7b-2692-46ca-8fef-80338d28ff43
+		summarizeBy: none
+		sourceColumn: udir_refund_pct
+
+	column failed_txn_mn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5738e805-a9e8-4909-8991-58e44f282858
+		sourceColumn: failed_txn_mn
+
+	column share_of_top50_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 4d6ba22f-b0ca-4a06-81b0-65c48556055e
+		summarizeBy: none
+		sourceColumn: share_of_top50_pct
+
+	partition fact_remitter_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\data\clean\fact_remitter_monthly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"month_date", type date}, {"bank_id", Int64.Type}, {"rank_in_month", Int64.Type},
+				        {"total_volume_mn", type number}, {"approved_pct", type number}, {"bd_pct", type number}, {"td_pct", type number},
+				        {"debit_reversal_mn", type number}, {"debit_reversal_success_pct", type number}, {"dr_success_suspect", type logical},
+				        {"udir_auto_update_pct", type number}, {"udir_refund_pct", type number}, {"failed_txn_mn", type number}, {"share_of_top50_pct", type number}
+				    }, "en-US")
+				in
+				    Typed
+

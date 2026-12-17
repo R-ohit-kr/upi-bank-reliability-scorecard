@@ -1,0 +1,80 @@
+/// One row per month. Jan 2022 to Nov 2026 from dim_month.csv, plus the 3 forecast months from forecast.csv (is_forecast = TRUE) so actuals and forecast share one axis.
+table dim_month
+	lineageTag: b1537563-f340-49e0-92c5-f6d24e6d50b2
+	dataCategory: Time
+
+	column month_date
+		dataType: dateTime
+		isUnique
+		isKey
+		formatString: mmm yyyy
+		lineageTag: 3d11c417-83c3-476c-8baf-9908d33a6f18
+		sourceColumn: month_date
+
+	column year
+		dataType: int64
+		lineageTag: 2144abbb-bd60-4d12-a0f7-f7dc1271aab4
+		summarizeBy: none
+		sourceColumn: year
+
+	column month_num
+		dataType: int64
+		lineageTag: 8949d3c5-b802-44a6-91bb-4dc146317875
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month_name
+		dataType: string
+		lineageTag: b4499c5d-43a0-4056-9b16-e8d78c7157b8
+		sourceColumn: month_name
+		sortByColumn: month_index
+
+	column fiscal_year
+		dataType: string
+		lineageTag: f595745c-a7a8-4f72-a5b3-6b8ca33d9cb4
+		sourceColumn: fiscal_year
+
+	column quarter
+		dataType: string
+		lineageTag: af46f235-7eab-44c7-a70d-d14a0710d6ad
+		sourceColumn: quarter
+
+	column is_forecast
+		dataType: boolean
+		lineageTag: 0999b42a-6c74-4e1d-bf09-87e543e893ba
+		sourceColumn: is_forecast
+
+	/// Months since Dec 2021 (Jan 2022 = 1). Sort key for month_name.
+	column month_index
+		dataType: int64
+		isHidden
+		lineageTag: af1349c0-093c-4ba7-82af-e2f1dd4a4430
+		summarizeBy: none
+		sourceColumn: month_index
+
+	partition dim_month = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\data\clean\dim_month.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"month_date", type date}, {"year", Int64.Type}, {"month_num", Int64.Type}, {"month_name", type text},
+				        {"fiscal_year", type text}, {"quarter", type text}
+				    }, "en-US"),
+				    Actual = Table.AddColumn(Typed, "is_forecast", each false, type logical),
+				    FcSource = Table.PromoteHeaders(Csv.Document(File.Contents(ProjectFolder & "\outputs\forecast.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]),
+				    FcDates = List.Distinct(List.Transform(FcSource[month_date], each Date.FromText(_, "en-US"))),
+				    NewDates = List.Sort(List.Difference(FcDates, Actual[month_date])),
+				    NewRows = Table.FromRecords(List.Transform(NewDates, (d) =>
+				        let fy = if Date.Month(d) >= 4 then Date.Year(d) else Date.Year(d) - 1 in
+				        [month_date = d, year = Date.Year(d), month_num = Date.Month(d),
+				         month_name = Date.ToText(d, "MMM yyyy", "en-US"),
+				         fiscal_year = "FY" & Text.End(Text.From(fy), 2) & "-" & Text.End(Text.From(fy + 1), 2),
+				         quarter = "Q" & Text.From(Date.QuarterOfYear(d)), is_forecast = true]),
+				        type table [month_date = date, year = Int64.Type, month_num = Int64.Type, month_name = text, fiscal_year = text, quarter = text, is_forecast = logical]),
+				    Combined = Table.Combine({Actual, NewRows}),
+				    WithIndex = Table.AddColumn(Combined, "month_index", each ([year] - 2022) * 12 + [month_num], Int64.Type)
+				in
+				    WithIndex
+

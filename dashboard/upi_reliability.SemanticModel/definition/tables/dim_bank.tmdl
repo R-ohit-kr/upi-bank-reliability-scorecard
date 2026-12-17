@@ -1,0 +1,71 @@
+/// One row per bank (63 banks) with bank type.
+table dim_bank
+	lineageTag: 247b90f6-02e0-4d63-9fc6-2e71513f36bb
+
+	column bank_id
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: b77907f8-c95a-4492-87a3-9845fa880fca
+		summarizeBy: none
+		sourceColumn: bank_id
+
+	column bank_name
+		dataType: string
+		lineageTag: ee3a87f0-3ee8-49f8-8466-8240a310c46e
+		sourceColumn: bank_name
+
+	column bank_type
+		dataType: string
+		lineageTag: 3418d628-891e-4948-991b-4f4e11437e50
+		sourceColumn: bank_type
+
+	column first_month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 91e011e8-8b95-4759-93a7-ad7214e3d387
+		sourceColumn: first_month
+
+	column last_month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: f400cbaa-e368-4ce6-91a2-30eb8b09c8db
+		sourceColumn: last_month
+
+	column months_in_top50
+		dataType: int64
+		lineageTag: 919b218e-b894-4699-8af0-aae0ed0f7de2
+		summarizeBy: none
+		sourceColumn: months_in_top50
+
+	column is_active
+		dataType: boolean
+		lineageTag: 934bc11c-6947-430d-87fa-8d95638c2529
+		sourceColumn: is_active
+
+	/// Sort helper for tier.
+	column tier_order = SWITCH ( LOOKUPVALUE ( tiers[tier], tiers[bank_name], dim_bank[bank_name] ), "Gold", 1, "Silver", 2, "Watch", 3, 4 )
+		dataType: int64
+		isHidden
+		lineageTag: f83b23bb-004c-4f5f-b31c-bf287bca5cf4
+		summarizeBy: none
+
+	/// K-means reliability tier from tiers.csv (Gold, Silver, Watch). 'Not tiered' = bank not in the last 12 months' tiering. Lives on dim_bank so it can slice fact measures.
+	column tier = VAR t = LOOKUPVALUE ( tiers[tier], tiers[bank_name], dim_bank[bank_name] ) RETURN IF ( ISBLANK ( t ), "Not tiered", t )
+		dataType: string
+		lineageTag: bc93b91d-775e-48fc-a00d-978817157e34
+		sortByColumn: tier_order
+
+	partition dim_bank = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\data\clean\dim_bank.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"bank_id", Int64.Type}, {"bank_name", type text}, {"bank_type", type text}, {"first_month", type date},
+				        {"last_month", type date}, {"months_in_top50", Int64.Type}, {"is_active", type logical}
+				    }, "en-US")
+				in
+				    Typed
+

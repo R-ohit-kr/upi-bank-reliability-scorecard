@@ -1,0 +1,321 @@
+month_date,bank_name,bank_type,td_pct,td_median_prev_12,times_normal,failed_txn_mn
+2023-10-01,State Bank of India,Public sector,2.93,1.035,2.8,85.877
+2026-10-01,State Bank of India,Public sector,1.09,0.265,4.1,78.047
+2024-10-01,State Bank of India,Public sector,1.61,0.375,4.3,72.102
+2026-07-01,State Bank of India,Public sector,0.68,0.305,2.2,45.03
+2025-03-01,State Bank of India,Public sector,0.9,0.41,2.2,44.605
+2025-01-01,State Bank of India,Public sector,0.84,0.4,2.1,39.182
+2024-04-01,State Bank of India,Public sector,0.89,0.43,2.1,31.873
+2024-09-01,State Bank of India,Public sector,0.75,0.29,2.6,30.503
+2023-02-01,India Post Payments Bank,Payments bank,19.26,3.19,6.0,29.788
+2025-08-01,Bank of India,Public sector,4.32,0.705,6.1,26.14
+2023-06-01,India Post Payments Bank,Payments bank,14.95,6.665,2.2,25.66
+2022-12-01,Bank of Baroda,Public sector,4.86,0.36,13.5,24.782
+2023-01-01,India Post Payments Bank,Payments bank,12.96,3.19,4.1,20.708
+2023-04-01,India Post Payments Bank,Payments bank,11.52,3.81,3.0,19.592
+2024-12-01,India Post Payments Bank,Payments bank,4.22,1.79,2.4,19.405
+2022-12-01,India Post Payments Bank,Payments bank,12.74,3.15,4.0,18.85
+2025-07-01,Bank of India,Public sector,2.44,0.695,3.5,14.791
+2023-11-01,Bank of India,Public sector,3.96,0.35,11.3,14.509
+2024-04-01,Bank of Baroda,Public sector,1.59,0.4,4.0,14.281
+2024-02-01,Central Bank of India,Public sector,7.8,2.005,3.9,13.989
+2022-07-01,Central Bank of India,Public sector,11.73,2.455,4.8,13.946
+2023-09-01,Indian Bank,Public sector,4.5,0.825,5.5,13.236
+2024-04-01,Kotak Mahindra Bank,Private,1.78,0.515,3.5,12.911
+2026-05-01,Punjab National Bank,Public sector,0.87,0.205,4.2,12.161
+2025-02-01,Airtel Payments Bank,Payments bank,2.41,0.255,9.5,11.919
+2026-06-01,Punjab National Bank,Public sector,0.85,0.245,3.5,11.789
+2023-08-01,Bank of Baroda,Public sector,1.63,0.29,5.6,11.345
+2026-10-01,India Post Payments Bank,Payments bank,1.15,0.505,2.3,11.305
+2026-08-01,Central Bank of India,Public sector,2.34,0.85,2.8,11.192
+2023-12-01,Airtel Payments Bank,Payments bank,3.43,0.615,5.6,10.977
+2022-09-01,India Post Payments Bank,Payments bank,9.07,2.54,3.6,10.798
+2026-11-01,Bank of Baroda,Public sector,0.57,0.085,6.7,10.514
+2026-07-01,Punjab National Bank,Public sector,0.7,0.3,2.3,10.291
+2023-06-01,Kotak Mahindra Bank,Private,2.34,0.87,2.7,10.211
+2026-06-01,Bank of Baroda,Public sector,0.59,0.065,9.1,9.99
+2025-08-01,Union Bank of India,Public sector,0.75,0.21,3.6,9.249
+2024-01-01,Central Bank of India,Public sector,5.18,1.84,2.8,9.242
+2026-03-01,Baroda U.P. Bank,Regional rural,10.17,1.94,5.2,9.163
+2024-02-01,IDBI Bank,Private,6.56,1.4,4.7,9.074
+2023-10-01,Bank of Baroda,Public sector,1.17,0.37,3.2,8.73
+2024-12-01,Punjab National Bank,Public sector,0.91,0.205,4.4,8.683
+2024-02-01,Kotak Mahindra Bank,Private,1.42,0.675,2.1,8.659
+2025-12-01,Canara Bank,Public sector,0.8,0.3,2.7,8.615
+2026-08-01,Canara Bank,Public sector,0.65,0.25,2.6,8.339
+2023-12-01,Baroda U.P. Bank,Regional rural,39.78,7.945,5.0,8.262
+2024-04-01,Punjab National Bank,Public sector,1.11,0.355,3.1,8.235
+2024-11-01,Bank of India,Public sector,1.65,0.535,3.1,8.205
+2022-08-01,Central Bank of India,Public sector,7.15,2.6,2.8,8.134
+2024-02-01,Bank of Baroda,Public sector,1.03,0.37,2.8,8.097
+2023-03-01,IDBI Bank,Private,7.16,1.09,6.6,8.017
+2025-12-01,Union Bank of India,Public sector,0.58,0.135,4.3,7.812
+2024-05-01,Bank of India,Public sector,1.68,0.315,5.3,7.636
+2022-11-01,Airtel Payments Bank,Payments bank,5.43,1.755,3.1,7.616
+2022-09-01,Punjab National Bank,Public sector,2.35,0.93,2.5,7.48
+2025-06-01,Bank of India,Public sector,1.3,0.56,2.3,7.418
+2024-03-01,Bank of Maharashtra,Public sector,4.83,1.315,3.7,7.409
+2026-07-01,Central Bank of India,Public sector,1.63,0.81,2.0,7.396
+2025-11-01,Indian Overseas Bank,Public sector,2.05,0.305,6.7,7.257
+2024-02-01,HDFC Bank,Private,0.69,0.165,4.2,7.242
+2022-10-01,Airtel Payments Bank,Payments bank,5.05,1.75,2.9,7.096
+2024-01-01,Baroda U.P. Bank,Regional rural,36.31,8.74,4.2,7.059
+2026-02-01,Punjab National Bank,Public sector,0.61,0.205,3.0,7.016
+2025-11-01,Canara Bank,Public sector,0.67,0.3,2.2,6.784
+2025-12-01,Punjab National Bank,Public sector,0.56,0.195,2.9,6.755
+2023-03-01,HDFC Bank,Private,0.85,0.24,3.5,6.621
+2026-01-01,Punjab National Bank,Public sector,0.54,0.195,2.8,6.604
+2023-02-01,Bank of Baroda,Public sector,1.28,0.475,2.7,6.43
+2022-08-01,HDFC Bank,Private,1.07,0.19,5.6,6.359
+2024-01-01,UCO Bank,Public sector,4.16,0.855,4.9,6.34
+2023-09-01,UCO Bank,Public sector,4.65,0.89,5.2,6.293
+2022-11-01,Punjab National Bank,Public sector,1.9,0.93,2.0,6.238
+2022-08-01,ICICI Bank,Private,1.63,0.38,4.3,6.192
+2025-07-01,Jammu & Kashmir Bank,Private,5.79,1.98,2.9,6.161
+2022-07-01,Karnataka Bank,Private,10.68,2.135,5.0,6.157
+2026-09-01,ICICI Bank,Private,0.73,0.035,20.9,5.85
+2024-04-01,Bank of India,Public sector,1.31,0.315,4.2,5.76
+2025-09-01,Baroda U.P. Bank,Regional rural,10.22,1.685,6.1,5.521
+2026-02-01,Baroda U.P. Bank,Regional rural,7.26,1.765,4.1,5.467
+2023-02-01,Fino Payments Bank,Payments bank,7.97,3.385,2.4,5.283
+2026-07-01,Bank of India,Public sector,0.68,0.31,2.2,5.196
+2023-07-01,Indian Bank,Public sector,1.86,0.825,2.3,5.148
+2023-09-01,HDFC Bank,Private,0.56,0.2,2.8,5.112
+2022-12-01,ICICI Bank,Private,1.17,0.49,2.4,4.988
+2025-02-01,NSDL Payments Bank,Payments bank,15.71,3.64,4.3,4.839
+2022-12-01,HDFC Bank,Private,0.69,0.19,3.6,4.831
+2023-07-01,Fino Payments Bank,Payments bank,5.21,2.495,2.1,4.731
+2025-10-01,Fino Payments Bank,Payments bank,1.86,0.215,8.7,4.622
+2024-03-01,Indian Overseas Bank,Public sector,2.42,1.175,2.1,4.55
+2023-01-01,Bank of Baroda,Public sector,0.87,0.425,2.0,4.548
+2026-06-01,Indian Overseas Bank,Public sector,1.03,0.235,4.4,4.53
+2024-02-01,Bank of Maharashtra,Public sector,3.26,0.985,3.3,4.42
+2024-11-01,Airtel Payments Bank,Payments bank,0.93,0.395,2.4,4.384
+2024-10-01,Jammu & Kashmir Bank,Private,5.43,1.78,3.1,4.236
+2024-01-01,IDBI Bank,Private,2.98,1.4,2.1,4.219
+2023-07-01,Indian Overseas Bank,Public sector,3.19,0.81,3.9,4.212
+2023-03-01,Indian Bank,Public sector,1.78,0.845,2.1,4.21
+2026-05-01,Indian Bank,Public sector,0.52,0.165,3.2,4.184
+2026-07-01,Rajasthan Marudhara Gramin Bank,Regional rural,5.63,1.64,3.4,4.18
+2025-08-01,Baroda U.P. Bank,Regional rural,7.63,1.685,4.5,4.103
+2022-09-01,Indian Bank,Public sector,2.31,0.95,2.4,4.048
+2023-11-01,Baroda U.P. Bank,Regional rural,21.53,5.9,3.6,4.043
+2025-03-01,NSDL Payments Bank,Payments bank,11.58,3.81,3.0,4.04
+2026-04-01,Rajasthan Marudhara Gramin Bank,Regional rural,6.03,1.81,3.3,3.965
+2022-09-01,ICICI Bank,Private,1.06,0.425,2.5,3.923
+2022-09-01,Fino Payments Bank,Payments bank,7.85,3.385,2.3,3.917
+2025-08-01,ICICI Bank,Private,0.52,0.05,10.4,3.914
+2022-08-01,Karnataka Bank,Private,6.62,2.44,2.7,3.905
+2023-06-01,UCO Bank,Public sector,3.46,0.87,4.0,3.862
+2022-12-01,Indian Overseas Bank,Public sector,3.62,1.02,3.5,3.786
+2025-12-01,Indian Overseas Bank,Public sector,1.01,0.355,2.8,3.776
+2023-03-01,Bank of Maharashtra,Public sector,3.74,1.27,2.9,3.77
+2024-07-01,Bank of India,Public sector,0.81,0.33,2.5,3.745
+2024-07-01,Jammu & Kashmir Bank,Private,5.34,1.715,3.1,3.646
+2023-04-01,Punjab and Sind Bank,Public sector,14.97,0.88,17.0,3.62
+2025-03-01,Jio Payments Bank,Payments bank,7.23,1.24,5.8,3.523
+2026-06-01,Telangana Grameena Bank,Regional rural,6.07,1.955,3.1,3.514
+2024-02-01,Bank of India,Public sector,0.9,0.305,3.0,3.503
+2025-08-01,Fino Payments Bank,Payments bank,1.42,0.175,8.1,3.372
+2026-02-01,NSDL Payments Bank,Payments bank,4.88,1.31,3.7,3.324
+2024-11-01,Jammu & Kashmir Bank,Private,4.29,1.78,2.4,3.279
+2025-11-01,Fino Payments Bank,Payments bank,1.34,0.225,6.0,3.254
+2022-09-01,Bank of Maharashtra,Public sector,3.83,0.88,4.4,3.198
+2023-08-01,IndusInd Bank,Private,3.08,0.395,7.8,3.19
+2022-07-01,Axis Bank,Private,0.97,0.305,3.2,3.182
+2024-12-01,Jammu & Kashmir Bank,Private,3.89,1.78,2.2,3.176
+2022-09-01,Maharashtra Gramin Bank,Regional rural,19.09,6.43,3.0,3.146
+2024-01-01,Bandhan Bank,Private,6.32,1.395,4.5,3.111
+2024-04-01,Punjab and Sind Bank,Public sector,9.01,2.975,3.0,3.109
+2025-01-01,Andhra Pragathi Grameena Bank,Regional rural,12.07,5.285,2.3,3.088
+2025-10-01,Punjab and Sind Bank,Public sector,4.98,0.56,8.9,3.06
+2025-09-01,Fino Payments Bank,Payments bank,1.32,0.175,7.5,3.051
+2026-04-01,NSDL Payments Bank,Payments bank,3.67,1.31,2.8,2.949
+2025-09-01,Kerala Gramin Bank,Regional rural,5.88,1.45,4.1,2.936
+2024-12-01,Andhra Pragathi Grameena Bank,Regional rural,11.16,5.285,2.1,2.914
+2024-07-01,Maharashtra Gramin Bank,Regional rural,11.07,2.465,4.5,2.825
+2023-04-01,Bank of Maharashtra,Public sector,2.68,1.325,2.0,2.716
+2022-10-01,Bank of India,Public sector,1.07,0.53,2.0,2.706
+2022-09-01,UCO Bank,Public sector,3.39,1.005,3.4,2.697
+2022-08-01,Axis Bank,Private,0.79,0.36,2.2,2.679
+2024-07-01,Rajasthan Marudhara Gramin Bank,Regional rural,10.47,1.62,6.5,2.678
+2022-11-01,IDFC FIRST Bank,Private,4.53,1.71,2.6,2.55
+2024-01-01,Karnataka Gramin Bank,Regional rural,10.41,1.5,6.9,2.549
+2022-07-01,Bank of India,Public sector,1.14,0.505,2.3,2.514
+2024-10-01,Andhra Pragathi Grameena Bank,Regional rural,11.34,4.945,2.3,2.486
+2023-09-01,Indian Overseas Bank,Public sector,1.79,0.88,2.0,2.471
+2025-07-01,Indian Overseas Bank,Public sector,0.76,0.355,2.1,2.454
+2023-10-01,IndusInd Bank,Private,2.06,0.455,4.5,2.396
+2024-08-01,Karnataka Gramin Bank,Regional rural,7.83,2.045,3.8,2.364
+2024-11-01,Kerala Gramin Bank,Regional rural,5.89,1.635,3.6,2.35
+2025-12-01,Jio Payments Bank,Payments bank,2.75,0.92,3.0,2.348
+2023-08-01,Indian Overseas Bank,Public sector,1.67,0.81,2.1,2.321
+2023-08-01,Baroda U.P. Bank,Regional rural,14.36,4.77,3.0,2.263
+2022-07-01,Maharashtra Gramin Bank,Regional rural,14.55,5.375,2.7,2.255
+2026-06-01,Punjab and Sind Bank,Public sector,3.11,0.845,3.7,2.249
+2025-09-01,UCO Bank,Public sector,0.79,0.17,4.6,2.225
+2023-01-01,IDBI Bank,Private,2.13,0.79,2.7,2.224
+2025-08-01,Jio Payments Bank,Payments bank,3.55,1.18,3.0,2.166
+2022-12-01,Bank of Maharashtra,Public sector,2.23,1.0,2.2,2.079
+2023-12-01,RBL Bank,Private,13.8,1.4,9.9,2.066
+2023-09-01,Baroda U.P. Bank,Regional rural,12.86,4.77,2.7,2.064
+2022-10-01,IDFC FIRST Bank,Private,3.68,1.57,2.3,2.047
+2024-12-01,Kerala Gramin Bank,Regional rural,4.95,1.635,3.0,2.04
+2026-07-01,IDBI Bank,Private,0.85,0.295,2.9,2.006
+2024-02-01,Bandhan Bank,Private,4.04,1.395,2.9,1.992
+2023-01-01,Bandhan Bank,Private,5.4,2.655,2.0,1.936
+2022-09-01,Equitas Small Finance Bank,Small finance,8.5,1.265,6.7,1.9
+2022-09-01,IDFC FIRST Bank,Private,3.78,1.44,2.6,1.892
+2026-10-01,IndusInd Bank,Private,0.63,0.275,2.3,1.859
+2024-01-01,RBL Bank,Private,11.68,1.4,8.3,1.856
+2025-08-01,AU Small Finance Bank,Small finance,2.33,0.235,9.9,1.847
+2023-09-01,IndusInd Bank,Private,1.79,0.435,4.1,1.844
+2025-06-01,Fino Payments Bank,Payments bank,0.88,0.16,5.5,1.842
+2025-09-01,Karnataka Gramin Bank,Regional rural,5.85,2.345,2.5,1.823
+2026-05-01,IDBI Bank,Private,0.77,0.32,2.4,1.808
+2024-11-01,Andhra Pradesh Grameena Vikas Bank,Regional rural,5.67,1.45,3.9,1.795
+2025-04-01,Karnataka Bank,Private,1.27,0.375,3.4,1.744
+2025-01-01,Rajasthan Marudhara Gramin Bank,Regional rural,5.43,2.24,2.4,1.728
+2026-08-01,Federal Bank,Private,0.55,0.05,11.0,1.719
+2025-02-01,Rajasthan Marudhara Gramin Bank,Regional rural,5.59,2.42,2.3,1.718
+2025-08-01,IDBI Bank,Private,0.83,0.255,3.3,1.716
+2024-03-01,Karur Vysya Bank,Private,2.51,0.52,4.8,1.699
+2023-05-01,Punjab and Sind Bank,Public sector,7.21,0.92,7.8,1.695
+2022-08-01,Bank of Maharashtra,Public sector,2.04,0.86,2.4,1.631
+2026-09-01,IDBI Bank,Private,0.69,0.28,2.5,1.626
+2025-11-01,IndusInd Bank,Private,0.74,0.225,3.3,1.616
+2025-08-01,Federal Bank,Private,0.59,0.085,6.9,1.572
+2026-03-01,Maharashtra Gramin Bank,Regional rural,3.46,1.52,2.3,1.54
+2024-02-01,RBL Bank,Private,10.06,2.365,4.3,1.536
+2026-08-01,Punjab and Sind Bank,Public sector,1.95,0.77,2.5,1.5
+2025-11-01,Jio Payments Bank,Payments bank,1.97,0.92,2.1,1.494
+2025-10-01,AU Small Finance Bank,Small finance,1.81,0.305,5.9,1.488
+2024-10-01,Rajasthan Marudhara Gramin Bank,Regional rural,4.91,1.695,2.9,1.438
+2026-09-01,Punjab and Sind Bank,Public sector,1.86,0.77,2.4,1.428
+2025-07-01,Fino Payments Bank,Payments bank,0.64,0.16,4.0,1.427
+2023-05-01,Baroda U.P. Bank,Regional rural,11.4,4.53,2.5,1.404
+2025-03-01,ESAF Small Finance Bank,Small finance,4.26,0.215,19.8,1.357
+2024-01-01,ESAF Small Finance Bank,Small finance,6.37,1.045,6.1,1.332
+2022-12-01,Punjab and Sind Bank,Public sector,6.59,0.86,7.7,1.326
+2022-10-01,Punjab and Sind Bank,Public sector,7.13,0.77,9.3,1.325
+2025-06-01,IndusInd Bank,Private,0.64,0.175,3.7,1.258
+2026-03-01,IDBI Bank,Private,0.54,0.245,2.2,1.234
+2023-08-01,Punjab and Sind Bank,Public sector,4.48,2.14,2.1,1.221
+2022-09-01,Ujjivan Small Finance Bank,Small finance,6.33,2.98,2.1,1.189
+2023-11-01,RBL Bank,Private,7.95,1.4,5.7,1.173
+2024-08-01,Sarva Haryana Gramin Bank,Regional rural,5.7,1.3,4.4,1.159
+2022-10-01,Equitas Small Finance Bank,Small finance,4.83,1.56,3.1,1.069
+2023-06-01,Federal Bank,Private,0.72,0.215,3.3,1.061
+2023-08-01,Kerala Gramin Bank,Regional rural,4.7,0.715,6.6,1.008
+2023-11-01,Federal Bank,Private,0.58,0.2,2.9,1.003
+2024-04-01,Karnataka Gramin Bank,Regional rural,3.72,1.81,2.1,0.998
+2024-08-01,Karur Vysya Bank,Private,1.3,0.455,2.9,0.964
+2024-12-01,Sarva Haryana Gramin Bank,Regional rural,4.46,0.85,5.2,0.955
+2026-05-01,Bandhan Bank,Private,0.93,0.33,2.8,0.948
+2024-01-01,Kerala Gramin Bank,Regional rural,3.96,0.96,4.1,0.935
+2025-08-01,Sarva Haryana Gramin Bank,Regional rural,3.51,1.75,2.0,0.93
+2024-09-01,Karur Vysya Bank,Private,1.25,0.485,2.6,0.919
+2025-09-01,Punjab and Sind Bank,Public sector,1.51,0.56,2.7,0.892
+2024-09-01,Sarva Haryana Gramin Bank,Regional rural,4.47,1.395,3.2,0.885
+2024-02-01,Karnataka Gramin Bank,Regional rural,3.64,1.565,2.3,0.841
+2024-02-01,ESAF Small Finance Bank,Small finance,3.99,1.045,3.8,0.822
+2025-01-01,AU Small Finance Bank,Small finance,1.15,0.245,4.7,0.803
+2023-10-01,Ujjivan Small Finance Bank,Small finance,2.28,0.66,3.5,0.795
+2025-07-01,Karur Vysya Bank,Private,0.81,0.315,2.6,0.77
+2023-10-01,RBL Bank,Private,5.15,1.1,4.7,0.767
+2026-06-01,ESAF Small Finance Bank,Small finance,2.03,0.28,7.2,0.764
+2026-06-01,Tamilnad Mercantile Bank,Private,1.12,0.495,2.3,0.761
+2025-11-01,AU Small Finance Bank,Small finance,0.95,0.375,2.5,0.759
+2026-03-01,Bandhan Bank,Private,0.74,0.33,2.2,0.756
+2024-02-01,Kerala Gramin Bank,Regional rural,2.88,1.105,2.6,0.725
+2022-11-01,Federal Bank,Private,0.59,0.29,2.0,0.721
+2022-12-01,IndusInd Bank,Private,0.99,0.44,2.2,0.72
+2025-08-01,Tamilnad Mercantile Bank,Private,1.28,0.37,3.5,0.715
+2025-07-01,Tamilnad Mercantile Bank,Private,1.27,0.315,4.0,0.71
+2025-08-01,Ujjivan Small Finance Bank,Small finance,1.28,0.38,3.4,0.701
+2023-06-01,Karnataka Gramin Bank,Regional rural,3.73,1.8,2.1,0.698
+2022-11-01,Yes Bank,Private,0.85,0.23,3.7,0.682
+2023-06-01,Punjab and Sind Bank,Public sector,2.79,1.12,2.5,0.666
+2024-03-01,Tamilnad Mercantile Bank,Private,1.75,0.355,4.9,0.642
+2025-07-01,Ujjivan Small Finance Bank,Small finance,1.16,0.375,3.1,0.638
+2026-11-01,Kerala Gramin Bank,Regional rural,0.86,0.335,2.6,0.63
+2023-09-01,RBL Bank,Private,4.68,1.1,4.3,0.623
+2026-04-01,ESAF Small Finance Bank,Small finance,1.69,0.21,8.0,0.621
+2026-09-01,ESAF Small Finance Bank,Small finance,1.6,0.665,2.4,0.62
+2024-01-01,Ujjivan Small Finance Bank,Small finance,1.59,0.66,2.4,0.609
+2022-08-01,Equitas Small Finance Bank,Small finance,2.78,0.97,2.9,0.603
+2025-02-01,Sarva Haryana Gramin Bank,Regional rural,2.9,0.85,3.4,0.601
+2022-08-01,Karur Vysya Bank,Private,1.57,0.77,2.0,0.6
+2025-06-01,Punjab and Sind Bank,Public sector,1.06,0.48,2.2,0.584
+2026-08-01,Kerala Gramin Bank,Regional rural,0.84,0.36,2.3,0.576
+2026-05-01,ESAF Small Finance Bank,Small finance,1.5,0.245,6.1,0.575
+2022-08-01,Tamilnad Mercantile Bank,Private,3.31,0.9,3.7,0.567
+2023-12-01,Standard Chartered Bank,Foreign,2.08,0.765,2.7,0.564
+2024-04-01,Yes Bank,Private,0.53,0.155,3.4,0.562
+2024-03-01,AU Small Finance Bank,Small finance,1.23,0.295,4.2,0.556
+2023-09-01,Standard Chartered Bank,Foreign,2.33,0.98,2.4,0.552
+2022-12-01,South Indian Bank,Private,1.59,0.38,4.2,0.541
+2023-09-01,Tamilnad Mercantile Bank,Private,1.95,0.325,6.0,0.539
+2025-07-01,AU Small Finance Bank,Small finance,0.68,0.185,3.7,0.528
+2023-01-01,Yes Bank,Private,0.69,0.28,2.5,0.521
+2025-12-01,Tamilnad Mercantile Bank,Private,0.83,0.335,2.5,0.518
+2025-09-01,AU Small Finance Bank,Small finance,0.66,0.28,2.4,0.509
+2022-09-01,AU Small Finance Bank,Small finance,2.66,0.505,5.3,0.493
+2023-08-01,RBL Bank,Private,3.56,1.1,3.2,0.487
+2025-04-01,Ujjivan Small Finance Bank,Small finance,0.94,0.375,2.5,0.485
+2023-10-01,Kerala Gramin Bank,Regional rural,2.1,0.715,2.9,0.482
+2024-04-01,AU Small Finance Bank,Small finance,1.05,0.3,3.5,0.482
+2026-04-01,Ujjivan Small Finance Bank,Small finance,0.75,0.275,2.7,0.477
+2022-07-01,Tamilnad Mercantile Bank,Private,2.88,0.755,3.8,0.474
+2024-02-01,Standard Chartered Bank,Foreign,1.78,0.765,2.3,0.473
+2023-11-01,Kerala Gramin Bank,Regional rural,1.97,0.96,2.1,0.471
+2025-08-01,DBS Bank India,Foreign,1.48,0.085,17.4,0.464
+2025-02-01,ESAF Small Finance Bank,Small finance,1.57,0.215,7.3,0.452
+2026-11-01,Equitas Small Finance Bank,Small finance,1.48,0.145,10.2,0.45
+2024-06-01,Tamilnad Mercantile Bank,Private,1.17,0.475,2.5,0.447
+2022-12-01,RBL Bank,Private,4.3,1.36,3.2,0.442
+2025-08-01,Saraswat Co-operative Bank,Co-operative,1.37,0.18,7.6,0.411
+2023-06-01,Citibank,Foreign,2.18,0.695,3.1,0.404
+2026-11-01,Ujjivan Small Finance Bank,Small finance,0.56,0.225,2.5,0.399
+2024-05-01,AU Small Finance Bank,Small finance,0.83,0.34,2.4,0.396
+2023-04-01,Standard Chartered Bank,Foreign,1.89,0.915,2.1,0.389
+2025-02-01,South Indian Bank,Private,0.6,0.08,7.5,0.383
+2026-06-01,Saraswat Co-operative Bank,Co-operative,1.08,0.515,2.1,0.373
+2023-12-01,AU Small Finance Bank,Small finance,1.02,0.25,4.1,0.369
+2022-12-01,DBS Bank India,Foreign,1.8,0.27,6.7,0.362
+2024-12-01,Standard Chartered Bank,Foreign,1.3,0.53,2.5,0.358
+2026-05-01,Saraswat Co-operative Bank,Co-operative,1.0,0.475,2.1,0.353
+2024-10-01,Standard Chartered Bank,Foreign,1.24,0.38,3.3,0.347
+2023-02-01,Tamilnad Mercantile Bank,Private,1.71,0.755,2.3,0.346
+2023-06-01,Kerala Gramin Bank,Regional rural,1.95,0.965,2.0,0.344
+2023-10-01,Citibank,Foreign,1.72,0.655,2.6,0.34
+2023-01-01,Tamilnad Mercantile Bank,Private,1.59,0.755,2.1,0.336
+2023-10-01,Tamilnad Mercantile Bank,Private,1.12,0.39,2.9,0.331
+2022-12-01,Yes Bank,Private,0.68,0.28,2.4,0.33
+2022-11-01,Punjab and Sind Bank,Public sector,1.68,0.815,2.1,0.305
+2023-02-01,South Indian Bank,Private,0.92,0.39,2.4,0.299
+2022-08-01,AU Small Finance Bank,Small finance,1.69,0.28,6.0,0.297
+2023-05-01,AU Small Finance Bank,Small finance,1.11,0.385,2.9,0.296
+2022-09-01,Kerala Gramin Bank,Regional rural,2.66,1.18,2.3,0.285
+2023-06-01,AU Small Finance Bank,Small finance,1.05,0.385,2.7,0.279
+2023-09-01,South Indian Bank,Private,0.62,0.16,3.9,0.268
+2026-03-01,ESAF Small Finance Bank,Small finance,0.69,0.21,3.3,0.263
+2025-04-01,Standard Chartered Bank,Foreign,0.97,0.37,2.6,0.262
+2022-07-01,Standard Chartered Bank,Foreign,1.56,0.525,3.0,0.258
+2022-08-01,Standard Chartered Bank,Foreign,1.52,0.57,2.7,0.257
+2024-07-01,Equitas Small Finance Bank,Small finance,0.77,0.08,9.6,0.257
+2026-01-01,ESAF Small Finance Bank,Small finance,0.63,0.21,3.0,0.233
+2024-06-01,Equitas Small Finance Bank,Small finance,0.71,0.08,8.9,0.23
+2022-12-01,AU Small Finance Bank,Small finance,1.05,0.42,2.5,0.223
+2025-11-01,ESAF Small Finance Bank,Small finance,0.64,0.125,5.1,0.223
+2022-08-01,Citibank,Foreign,1.24,0.59,2.1,0.217
+2024-08-01,Equitas Small Finance Bank,Small finance,0.66,0.08,8.2,0.217
+2023-02-01,Saraswat Co-operative Bank,Co-operative,1.39,0.575,2.4,0.21
+2023-06-01,Saraswat Co-operative Bank,Co-operative,1.21,0.575,2.1,0.21
+2022-08-01,RBL Bank,Private,2.33,1.06,2.2,0.201
+2025-10-01,Saraswat Co-operative Bank,Co-operative,0.59,0.275,2.1,0.19
+2022-07-01,RBL Bank,Private,2.12,0.805,2.6,0.169
+2024-09-01,Saraswat Co-operative Bank,Co-operative,0.66,0.325,2.0,0.164
+2022-09-01,DBS Bank India,Foreign,0.96,0.255,3.8,0.159
+2025-02-01,Equitas Small Finance Bank,Small finance,0.54,0.085,6.4,0.154
+2022-10-01,DBS Bank India,Foreign,0.75,0.27,2.8,0.129

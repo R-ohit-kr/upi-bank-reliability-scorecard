@@ -1,0 +1,69 @@
+/// K-means reliability tier per bank (Gold, Silver, Watch), last 12 months.
+table tiers
+	lineageTag: fd18b007-49cf-478b-94fa-9ec063d330ee
+
+	column bank_name
+		dataType: string
+		isHidden
+		lineageTag: a4422758-bac6-4163-ada7-a7bc7279d7fc
+		sourceColumn: bank_name
+
+	column avg_td
+		dataType: double
+		formatString: 0.000
+		lineageTag: a693ce55-804c-4720-aee1-ef599084513e
+		summarizeBy: none
+		sourceColumn: avg_td
+
+	column td_std
+		dataType: double
+		formatString: 0.000
+		lineageTag: 44aa0494-665a-4799-9d50-fbe9eb90aa72
+		summarizeBy: none
+		sourceColumn: td_std
+
+	column dr_success
+		dataType: double
+		formatString: 0.00
+		lineageTag: a633fb93-838b-4da7-8e05-885bbbdf3767
+		summarizeBy: none
+		sourceColumn: dr_success
+
+	column months
+		dataType: int64
+		lineageTag: 0e9e14c1-9697-4bf5-97e8-775951c66eb2
+		summarizeBy: none
+		sourceColumn: months
+
+	column yoy_growth_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: ed984ed9-98fd-4fcc-84e6-2904e4b0b4b7
+		summarizeBy: none
+		sourceColumn: yoy_growth_pct
+
+	column cluster
+		dataType: int64
+		isHidden
+		lineageTag: dd75ac6a-ee60-479e-a21a-4009277b001f
+		summarizeBy: none
+		sourceColumn: cluster
+
+	column tier
+		dataType: string
+		lineageTag: 9fd12663-8d3c-436f-90a0-ab528dc36dda
+		sourceColumn: tier
+
+	partition tiers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\outputs\tiers.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"bank_name", type text}, {"avg_td", type number}, {"td_std", type number}, {"dr_success", type number},
+				        {"months", Int64.Type}, {"yoy_growth_pct", type number}, {"cluster", Int64.Type}, {"tier", type text}
+				    }, "en-US")
+				in
+				    Typed
+

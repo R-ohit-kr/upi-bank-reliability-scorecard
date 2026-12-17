@@ -1,0 +1,45 @@
+bank_name,avg_td,td_std,dr_success,months,yoy_growth_pct,cluster,tier
+AU Small Finance Bank,0.222,0.188,84.866,12,32.015,2,Silver
+Airtel Payments Bank,0.222,0.106,95.095,12,21.012,0,Gold
+Axis Bank,0.008,0.009,97.708,12,18.729,0,Gold
+Bandhan Bank,0.346,0.284,80.971,12,19.897,2,Silver
+Bank of Baroda,0.178,0.208,96.464,12,32.959,0,Gold
+Bank of India,0.267,0.213,86.894,12,28.899,2,Silver
+Bank of Maharashtra,0.128,0.132,90.422,12,25.991,0,Gold
+Canara Bank,0.332,0.229,83.924,12,31.932,2,Silver
+Central Bank of India,0.965,0.634,76.085,12,54.308,1,Watch
+City Union Bank,0.166,0.099,91.433,12,18.162,0,Gold
+DBS Bank India,0.142,0.067,84.307,12,4.625,2,Silver
+ESAF Small Finance Bank,1.016,0.567,79.018,12,12.455,1,Watch
+Equitas Small Finance Bank,0.267,0.406,84.348,12,6.409,2,Silver
+Federal Bank,0.105,0.144,98.211,12,17.937,0,Gold
+Fino Payments Bank,0.312,0.222,78.725,12,27.554,2,Silver
+HDFC Bank,0.028,0.026,95.362,12,12.994,0,Gold
+ICICI Bank,0.146,0.217,92.045,12,10.954,0,Gold
+IDBI Bank,0.402,0.282,77.459,12,17.793,2,Silver
+IDFC FIRST Bank,0.083,0.113,89.15,12,50.456,0,Gold
+India Post Payments Bank,0.448,0.317,92.034,12,40.743,0,Gold
+Indian Bank,0.181,0.143,83.306,12,32.185,2,Silver
+Indian Overseas Bank,0.244,0.369,91.219,12,45.712,0,Gold
+IndusInd Bank,0.256,0.158,78.102,12,29.361,2,Silver
+Jammu & Kashmir Bank,0.184,0.129,78.615,12,29.822,2,Silver
+Jio Payments Bank,0.509,0.726,97.74,12,58.411,0,Gold
+Karnataka Bank,0.144,0.096,85.893,12,18.864,2,Silver
+Karnataka Gramin Bank,0.922,0.758,63.881,12,77.275,1,Watch
+Karur Vysya Bank,0.199,0.08,85.14,12,22.511,2,Silver
+Kerala Gramin Bank,0.47,0.258,79.305,12,39.469,2,Silver
+Kotak Mahindra Bank,0.057,0.103,93.039,12,23.445,0,Gold
+Maharashtra Gramin Bank,1.622,0.783,50.084,12,29.393,1,Watch
+NSDL Payments Bank,1.573,1.424,85.889,12,62.054,1,Watch
+Punjab National Bank,0.46,0.29,88.63,12,36.235,2,Silver
+Punjab and Sind Bank,1.055,0.881,78.789,12,30.988,1,Watch
+Saraswat Co-operative Bank,0.571,0.245,78.86,12,20.792,2,Silver
+South Indian Bank,0.129,0.097,95.332,12,21.531,0,Gold
+State Bank of India,0.349,0.299,96.659,12,27.64,0,Gold
+Tamilnad Mercantile Bank,0.584,0.339,87.365,12,28.665,2,Silver
+Telangana Grameena Bank,1.948,1.69,68.445,12,38.579,1,Watch
+UCO Bank,0.095,0.057,91.728,12,31.415,0,Gold
+Ujjivan Small Finance Bank,0.29,0.189,89.912,12,27.591,0,Gold
+Union Bank of India,0.188,0.174,85.485,12,28.911,2,Silver
+Yes Bank,0.121,0.038,89.6,12,-2.053,0,Gold
+slice Small Finance Bank,0.082,0.072,94.69,12,445.501,0,Gold

@@ -1,0 +1,42 @@
+/// Holt-Winters 3-month volume forecast for the top 10 banks (Dec 2026 to Feb 2027).
+table forecast
+	lineageTag: 625ce74a-24d5-4fa2-8513-b1ebf76b05a1
+
+	column bank_name
+		dataType: string
+		isHidden
+		lineageTag: 1f5c5a12-193b-4f40-b1b9-5a9b74aed292
+		sourceColumn: bank_name
+
+	column month_date
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: c3450233-b3ff-4d7c-92c3-93471292a2c5
+		sourceColumn: month_date
+
+	column forecast_volume_mn
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 6b78b084-af47-4d82-98b6-9e5d56b767e7
+		sourceColumn: forecast_volume_mn
+
+	column holdout_mape_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 7c96d0ce-ed7b-4890-b7cb-2a3ebf69705a
+		summarizeBy: average
+		sourceColumn: holdout_mape_pct
+
+	partition forecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\outputs\forecast.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"bank_name", type text}, {"month_date", type date}, {"forecast_volume_mn", type number}, {"holdout_mape_pct", type number}
+				    }, "en-US")
+				in
+				    Typed
+

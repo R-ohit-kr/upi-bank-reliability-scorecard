@@ -1,0 +1,84 @@
+/// Reliability score (0-100) per bank, last 6 months (Jun-Nov 2026), from scripts/04_analysis.py.
+table scorecard
+	lineageTag: e81acaad-77bd-4398-8473-8f8b37287760
+
+	column rank
+		dataType: int64
+		lineageTag: fc87d814-fd9a-4c10-80f8-48d0a3845ff3
+		summarizeBy: none
+		sourceColumn: rank
+
+	column bank_name
+		dataType: string
+		isHidden
+		lineageTag: 6b17449f-ca2f-4f52-8888-c2e8b36f81d4
+		sourceColumn: bank_name
+
+	column bank_type
+		dataType: string
+		isHidden
+		lineageTag: bdabd56e-ecc9-475d-8725-3a92307ce1ea
+		sourceColumn: bank_type
+
+	column months
+		dataType: double
+		formatString: 0
+		lineageTag: 6ef6886a-39a9-4fae-938b-91a2b153e881
+		summarizeBy: none
+		sourceColumn: months
+
+	column volume_6m_mn
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 0f0d9204-cede-478d-8327-6e7c8de2151a
+		sourceColumn: volume_6m_mn
+
+	column td_6m_pct
+		dataType: double
+		formatString: 0.000
+		lineageTag: 0384c5c8-b0f3-4fc0-8b4c-ab8b717121bd
+		summarizeBy: none
+		sourceColumn: td_6m_pct
+
+	column dr_success_6m_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: b5f7ccfb-8f9b-4374-8a81-2ab028f0f655
+		summarizeBy: none
+		sourceColumn: dr_success_6m_pct
+
+	column td_prev_6m_pct
+		dataType: double
+		formatString: 0.000
+		lineageTag: 47a494cd-5d93-496b-8a65-f1bf172c9ccd
+		summarizeBy: none
+		sourceColumn: td_prev_6m_pct
+
+	column td_change
+		dataType: double
+		formatString: +0.000;-0.000;0.000
+		lineageTag: 243f11f2-a2bd-4b63-acc8-80494f004e6b
+		summarizeBy: none
+		sourceColumn: td_change
+
+	column reliability_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 13a7b07a-64b6-4963-82f4-cf112ab27135
+		summarizeBy: none
+		sourceColumn: reliability_score
+
+	partition scorecard = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\outputs\scorecard.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"rank", Int64.Type}, {"bank_name", type text}, {"bank_type", type text}, {"months", type number},
+				        {"volume_6m_mn", type number}, {"td_6m_pct", type number}, {"dr_success_6m_pct", type number},
+				        {"td_prev_6m_pct", type number}, {"td_change", type number}, {"reliability_score", type number}
+				    }, "en-US")
+				in
+				    Typed
+

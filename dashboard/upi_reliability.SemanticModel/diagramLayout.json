@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1345.2289248744264,
+            "y": 401.07228774362477
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "492832f2-d5fe-4235-a7a7-cc2c4e6f6e1b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 375.24199642590833,
+            "y": 213.90423593943706
+          },
+          "nodeIndex": "dim_bank",
+          "nodeLineageTag": "247b90f6-02e0-4d63-9fc6-2e71513f36bb",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1111.2289248744264,
+            "y": 426.66613620402075
+          },
+          "nodeIndex": "dim_month",
+          "nodeLineageTag": "b1537563-f340-49e0-92c5-f6d24e6d50b2",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 947.4464680998085,
+            "y": 752.14457548724954
+          },
+          "nodeIndex": "fact_remitter_monthly",
+          "nodeLineageTag": "74b5e963-92fe-4600-bb40-84a6230e092b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 662.22640448715583,
+            "y": 545.71669340140716
+          },
+          "nodeIndex": "forecast",
+          "nodeLineageTag": "625ce74a-24d5-4fa2-8513-b1ebf76b05a1",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 275.66845160494881
+          },
+          "nodeIndex": "scorecard",
+          "nodeLineageTag": "e81acaad-77bd-4398-8473-8f8b37287760",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 662.26551865865554,
+            "y": -25.134137219030663
+          },
+          "nodeIndex": "spikes",
+          "nodeLineageTag": "08b7aed5-43be-4904-bcf3-8a41b12426bd",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 88.2125827497045,
+            "y": -50
+          },
+          "nodeIndex": "tiers",
+          "nodeLineageTag": "fd18b007-49cf-478b-94fa-9ec063d330ee",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

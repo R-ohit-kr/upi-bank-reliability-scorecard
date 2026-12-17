@@ -1,0 +1,51 @@
+HEADER: Sr. No. | UPI Remitter Banks | Total Volume (In Mn.) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn.) | Debit Reversal Success %
+1 State Bank of India 6,938.04 89.81% 9.92% 0.27% 19.10 97.12%
+2 Bank of Baroda 1,844.58 84.91% 14.52% 0.57% 6.36 90.21%
+3 HDFC Bank Ltd. 1,781.50 92.20% 7.76% 0.04% 3.75 97.96%
+4 Union Bank of India 1,625.97 88.86% 10.90% 0.23% 5.22 90.58%
+5 Punjab National Bank 1,567.42 87.50% 11.91% 0.59% 9.23 80.50%
+6 Canara Bank 1,312.90 90.22% 9.32% 0.47% 4.94 75.54%
+7 Kotak Mahindra Bank 1,224.96 88.16% 11.76% 0.07% 3.23 93.04%
+8 Axis Bank Ltd. 1,143.17 92.72% 7.27% 0.01% 2.47 93.48%
+9 India Post Payments Bank Limited 942.11 80.31% 19.44% 0.26% 5.97 94.44%
+10 Indian Bank 882.74 85.84% 14.07% 0.08% 2.59 95.64%
+11 ICICI Bank Ltd. 864.31 94.95% 4.91% 0.14% 1.74 97.86%
+12 Bank of India 816.41 89.60% 10.28% 0.12% 3.31 88.52%
+13 Airtel Payments Bank Limited 736.65 79.50% 20.35% 0.15% 4.30 95.46%
+14 Indian Overseas Bank 503.35 89.42% 10.57% 0.00% 1.69 98.67%
+15 Central Bank of India 503.15 86.23% 13.21% 0.56% 2.64 73.56%
+16 UCO Bank 379.04 86.64% 13.28% 0.08% 1.52 92.99%
+17 Federal Bank Ltd. 310.03 89.00% 10.97% 0.03% 0.71 98.95%
+18 Fino Payments Bank Ltd. 300.89 76.30% 23.55% 0.15% 2.38 83.72%
+19 Indusind Bank Ltd. 291.73 84.42% 15.33% 0.25% 1.48 70.37%
+20 Bank of Maharashtra 281.42 90.05% 9.94% 0.01% 0.82 98.34%
+21 IDBI Bank Ltd. 243.26 89.57% 9.94% 0.50% 0.91 79.55%
+22 Tri O Tech Solutions Private Limited 239.05 100.00% 0.00% 0.00% 0.00 0.00%
+23 Yes Bank Ltd. 175.92 91.91% 7.98% 0.11% 0.33 91.65%
+24 Karnataka Bank Ltd. 171.89 89.23% 10.72% 0.06% 0.42 75.89%
+25 IDFC Bank Ltd. 153.85 90.45% 9.38% 0.17% 0.40 76.51%
+26 slice Small Finance Bank Limited 138.40 94.23% 5.74% 0.02% 0.38 99.43%
+27 The Jammu & Kashmir Bank Limited 131.62 92.07% 7.75% 0.18% 0.47 70.86%
+28 Baroda U.P. Bank 123.74 87.91% 9.56% 2.52% 1.78 67.51%
+29 Karur Vysya Bank 115.04 91.27% 8.52% 0.21% 0.36 85.43%
+30 Bandhan Bank Limited 112.26 92.80% 7.03% 0.17% 0.51 84.24%
+31 AU Small Finance Bank 106.65 84.37% 15.37% 0.26% 0.43 76.88%
+32 Jio Payments Bank Ltd 96.17 76.97% 22.59% 0.44% 1.09 95.01%
+33 The South Indian Bank Limited 91.86 92.47% 7.40% 0.12% 0.19 92.58%
+34 Rajasthan Marudhara Gramin Bank 78.94 83.17% 16.35% 0.48% 0.59 81.95%
+35 Punjab And Sind Bank 78.78 84.26% 14.73% 1.01% 0.52 65.18%
+36 NSDL Payments Bank Limited 78.02 78.56% 21.00% 0.44% 0.72 90.25%
+37 Kerala Gramin Bank 73.24 91.59% 7.55% 0.86% 0.54 54.19%
+38 Tamilnad Mercantile Bank Limited 71.88 89.56% 9.60% 0.84% 0.19 85.37%
+39 Karnataka Gramin Bank 71.54 87.80% 11.88% 0.32% 0.36 79.90%
+40 Ujjivan Small Finance Bank Limited 71.19 84.47% 14.97% 0.56% 0.30 79.66%
+41 City Union Bank 65.96 90.60% 9.22% 0.18% 0.14 99.09%
+42 Chaitanya Godavari Grameena Bank 58.05 88.13% 11.64% 0.23% 0.20 90.30%
+43 Telangana Grameena Bank 57.78 86.84% 12.74% 0.43% 0.22 78.11%
+44 Maharashtra Gramin Bank 47.58 85.11% 13.71% 1.18% 0.27 47.86%
+45 Saraswat Co-Operative Bank 37.42 92.44% 7.07% 0.49% 0.11 85.95%
+46 ESAF Small Finance Bank Ltd 36.34 95.17% 4.05% 0.78% 0.18 97.09%
+47 Sarva Haryana Gramin Bank 34.09 84.14% 14.55% 1.31% 0.18 87.15%
+48 One Mobikwik Systems Limited 33.91 100.00% 0.00% 0.00% 0.00 0.00%
+49 Dbs Bank India Limited 31.70 89.95% 9.84% 0.21% 0.09 93.79%
+50 Equitas Small Finance Bank 30.43 85.10% 13.42% 1.48% 0.22 36.69%

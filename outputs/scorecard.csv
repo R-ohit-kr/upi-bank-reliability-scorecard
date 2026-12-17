@@ -1,0 +1,49 @@
+rank,bank_name,bank_type,months,volume_6m_mn,td_6m_pct,dr_success_6m_pct,td_prev_6m_pct,td_change,reliability_score
+1,slice Small Finance Bank,Small finance,6.0,696.55,0.053,98.218,0.112,-0.06,92.0
+2,HDFC Bank,Private,6.0,10576.22,0.017,98.682,0.039,-0.022,91.9
+3,Axis Bank,Private,6.0,6481.62,0.01,96.726,0.005,0.005,89.2
+4,Bank of Maharashtra,Public sector,6.0,1645.27,0.081,94.674,0.176,-0.095,86.0
+5,UCO Bank,Public sector,6.0,2211.88,0.078,94.142,0.11,-0.032,83.9
+6,IDFC FIRST Bank,Private,6.0,1066.34,0.07,87.036,0.094,-0.024,79.1
+7,South Indian Bank,Private,6.0,541.25,0.109,91.84,0.153,-0.044,77.6
+8,Federal Bank,Private,6.0,1849.89,0.146,98.058,0.065,0.081,74.4
+9,Yes Bank,Private,6.0,1067.62,0.123,90.69,0.119,0.004,73.0
+10,Karnataka Bank,Private,6.0,1019.35,0.085,81.19,0.201,-0.116,72.5
+11,Airtel Payments Bank,Payments bank,6.0,4570.28,0.192,94.956,0.254,-0.062,70.9
+12,Indian Bank,Public sector,6.0,5148.14,0.172,94.656,0.194,-0.022,70.5
+13,Kotak Mahindra Bank,Private,6.0,7224.7,0.085,86.995,0.029,0.056,70.4
+14,Jio Payments Bank,Payments bank,6.0,604.91,0.244,98.144,0.721,-0.477,69.6
+15,AU Small Finance Bank,Small finance,6.0,619.39,0.168,88.044,0.275,-0.107,68.6
+16,City Union Bank,Private,6.0,400.05,0.161,82.236,0.17,-0.008,62.7
+17,Jammu & Kashmir Bank,Private,6.0,783.18,0.154,74.888,0.208,-0.054,62.2
+18,Chaitanya Godavari Grameena Bank,Regional rural,6.0,337.35,0.237,85.848,1.043,-0.806,60.8
+19,Indian Overseas Bank,Public sector,6.0,2892.44,0.232,92.672,0.23,0.003,60.6
+20,ICICI Bank,Private,6.0,4914.22,0.184,89.822,0.106,0.078,60.4
+21,DBS Bank India,Foreign,6.0,194.99,0.164,75.522,0.12,0.044,55.7
+22,India Post Payments Bank,Payments bank,6.0,5607.99,0.367,93.168,0.533,-0.166,54.0
+23,Union Bank of India,Public sector,6.0,9475.57,0.206,83.028,0.17,0.036,53.8
+24,Karur Vysya Bank,Private,6.0,690.34,0.222,84.634,0.178,0.044,53.2
+25,Bandhan Bank,Private,6.0,655.0,0.252,79.445,0.446,-0.193,52.6
+26,Bank of Baroda,Public sector,6.0,10837.67,0.295,94.608,0.061,0.234,50.9
+27,Punjab National Bank,Public sector,6.0,9122.72,0.404,89.426,0.506,-0.102,48.6
+28,Ujjivan Small Finance Bank,Small finance,6.0,418.14,0.31,88.064,0.275,0.035,47.0
+29,Canara Bank,Public sector,6.0,7641.2,0.327,83.492,0.334,-0.007,44.0
+30,State Bank of India,Public sector,6.0,40616.68,0.466,95.622,0.237,0.229,43.3
+31,Fino Payments Bank,Payments bank,6.0,1775.83,0.267,68.532,0.348,-0.081,43.2
+32,NSDL Payments Bank,Payments bank,6.0,491.46,0.72,90.054,2.365,-1.645,43.1
+33,Bank of India,Public sector,6.0,4726.19,0.299,82.312,0.226,0.072,42.0
+34,Karnataka Gramin Bank,Regional rural,6.0,404.56,0.47,73.908,1.387,-0.918,37.6
+35,Saraswat Co-operative Bank,Co-operative,6.0,218.03,0.577,85.18,0.565,0.012,33.4
+36,Tamilnad Mercantile Bank,Private,6.0,430.46,0.632,88.078,0.531,0.101,31.2
+37,IndusInd Bank,Private,6.0,1658.6,0.339,71.678,0.175,0.164,30.9
+38,Sarva Haryana Gramin Bank,Regional rural,6.0,198.75,0.833,74.99,1.346,-0.513,30.2
+39,IDBI Bank,Private,6.0,1440.66,0.477,77.576,0.337,0.139,26.9
+40,Equitas Small Finance Bank,Small finance,6.0,184.97,0.443,71.244,0.089,0.354,24.3
+41,Kerala Gramin Bank,Regional rural,6.0,411.7,0.63,78.942,0.308,0.322,23.3
+42,Central Bank of India,Public sector,6.0,2847.87,0.968,71.278,0.973,-0.006,20.1
+43,Maharashtra Gramin Bank,Regional rural,6.0,277.6,1.503,52.86,1.732,-0.23,19.6
+44,Rajasthan Marudhara Gramin Bank,Regional rural,6.0,460.45,1.701,67.514,2.27,-0.57,19.6
+45,Baroda U.P. Bank,Regional rural,6.0,660.88,2.383,66.604,6.408,-4.026,17.8
+46,ESAF Small Finance Bank,Small finance,6.0,229.16,1.184,72.214,0.855,0.329,13.6
+47,Punjab and Sind Bank,Public sector,6.0,460.58,1.538,70.734,0.542,0.997,8.4
+48,Telangana Grameena Bank,Regional rural,6.0,344.73,2.116,64.282,1.837,0.279,5.1

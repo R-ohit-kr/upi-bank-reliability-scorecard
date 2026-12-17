@@ -1,0 +1,51 @@
+HEADER: Sr. No. | UPI Remitter Banks | Total Volume (In Mn.) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn.) | Debit Reversal Success % | UDIR Auto Update SR% | UDIR Refund SR%
+1 State Bank of India 6,845.84 90.78% 9.11% 0.10% 18.33 96.60% 99.65% 88.41%
+2 Bank of Baroda 1,831.43 86.18% 13.79% 0.04% 5.38 95.15% 88.10% 86.92%
+3 HDFC Bank Ltd. 1,786.33 93.07% 6.93% 0.00% 3.14 100.00% 98.83% 96.88%
+4 Union Bank of India 1,601.83 89.49% 10.32% 0.20% 5.13 80.39% 40.51% 90.92%
+5 Punjab National Bank 1,539.54 88.81% 11.08% 0.11% 8.94 93.39% 49.94% 82.83%
+6 Canara Bank 1,282.89 90.23% 9.12% 0.65% 4.47 79.63% 90.67% 94.46%
+7 Kotak Mahindra Bank 1,213.96 88.72% 11.26% 0.02% 0.19 2.88% 91.69% 95.15%
+8 Axis Bank Ltd. 1,071.07 92.81% 7.19% 0.00% 2.16 93.93% 95.51% 95.66%
+9 India Post Payments Bank Limited 950.23 81.42% 18.44% 0.13% 6.31 96.28% 96.29% 95.13%
+10 Indian Bank 868.94 88.19% 11.47% 0.34% 3.04 91.66% 90.45% 92.07%
+11 ICICI Bank Ltd. 829.39 95.14% 4.83% 0.03% 0.08 1.73% 99.28% 96.60%
+12 Airtel Payments Bank Limited 804.88 73.30% 26.58% 0.12% 4.26 95.81% 91.52% 77.60%
+13 Bank Of India 791.93 90.62% 9.26% 0.12% 2.84 89.18% 46.80% 74.96%
+14 Indian Overseas Bank 483.83 90.29% 9.65% 0.06% 1.82 90.19% 98.19% 69.01%
+15 Central Bank of India 478.28 84.06% 13.60% 2.34% 5.17 55.15% 15.30% 0.00%
+16 UCO Bank 373.51 87.38% 12.49% 0.14% 1.56 90.34% 94.29% 49.74%
+17 Federal Bank Ltd. 312.60 89.64% 9.80% 0.55% 0.71 93.60% 99.71% 97.10%
+18 Fino Payments Bank Ltd. 303.47 76.37% 23.28% 0.35% 0.06 8.86% 86.46% 0.00%
+19 Indusind Bank Ltd. 275.94 84.64% 15.02% 0.34% 1.30 73.32% 99.60% 96.79%
+20 Bank of Maharashtra 274.23 90.49% 9.45% 0.06% 0.82 88.71% 99.64% 65.06%
+21 IDBI Bank Ltd. 243.24 90.59% 9.21% 0.19% 0.66 85.71% 97.89% 63.78%
+22 Tri O Tech Solutions Private Limited 219.49 100.00% 0.00% 0.00% - 0.00% 0.00% 97.88%
+23 IDFC Bank Ltd. 180.56 92.63% 7.34% 0.03% 0.30 89.79% 79.06% 88.98%
+24 Yes Bank Ltd. 178.17 92.02% 7.88% 0.10% 0.30 90.23% 98.13% 96.13%
+25 Karnataka Bank Ltd. 171.82 89.30% 10.56% 0.14% 0.39 84.70% 14.73% 0.00%
+26 The Jammu & Kashmir Bank Limited 134.16 92.34% 7.57% 0.08% 0.42 83.59% 70.76% 49.11%
+27 Karur Vysya Bank 117.08 92.19% 7.61% 0.20% 0.33 83.90% 64.92% 0.00%
+28 slice Small Finance Bank Limited 111.85 94.25% 5.72% 0.03% 0.32 100.00% 54.11% 97.68%
+29 Bandhan Bank Limited 110.42 92.71% 6.70% 0.59% 0.29 0.79% 33.99% 17.43%
+30 Baroda U.P. Bank 109.67 88.60% 8.96% 2.44% 1.40 58.86% 32.41% 0.00%
+31 AU small Finance Bank 104.43 85.48% 14.44% 0.08% 0.32 100.00% 82.89% 57.96%
+32 Jio Payments Bank Ltd 101.65 78.02% 21.64% 0.34% 1.22 98.65% 80.44% 90.62%
+33 The South Indian Bank Limited 91.45 92.98% 6.84% 0.18% 0.19 81.59% 94.83% 97.16%
+34 NSDL Payments Bank Limited 85.06 75.87% 22.96% 1.17% 1.25 84.10% 22.07% 0.00%
+35 Rajasthan Marudhara Gramin Bank 78.46 83.38% 15.44% 1.18% 0.59 39.28% 90.10% 0.00%
+36 Punjab and Sind Bank 76.94 85.18% 12.88% 1.95% 0.70 55.94% 70.03% 96.83%
+37 Tamilnad Mercantile Bank Limited 72.54 90.91% 8.73% 0.36% 0.16 85.75% 62.30% 25.45%
+38 Ujjivan Small Finance Bank Limited 70.35 85.77% 14.02% 0.21% 0.22 100.00% 63.22% 0.00%
+39 Kerala Gramin Bank 68.61 91.87% 7.29% 0.84% 0.09 0.08% 96.99% 94.25%
+40 City Union Bank 67.95 91.23% 8.70% 0.07% 0.00 14.34% 99.87% 96.93%
+41 Karnataka Gramin Bank 67.33 87.91% 11.86% 0.23% 0.45 48.46% 51.75% 94.71%
+42 Chaitanya Godavari Grameena Bank 57.58 89.33% 10.50% 0.16% 0.19 84.42% 95.35% 0.00%
+43 Telangana Grameena Bank 56.38 87.03% 12.40% 0.57% 0.17 72.81% 48.47% 86.81%
+44 Maharashtra Gramin Bank 45.87 84.40% 14.36% 1.23% 0.09 0.00% 94.46% 54.40%
+45 ESAF Small Finance Bank Ltd 41.09 90.60% 8.63% 0.77% 0.16 68.14% 99.77% 92.53%
+46 Saraswat Co-operative Bank 36.43 92.75% 6.78% 0.47% 0.09 87.20% 49.66% 0.00%
+47 Sarva Haryana Gramin Bank 33.23 87.53% 11.79% 0.68% 0.04 14.25% 37.02% 0.00%
+48 DBS Bank India Limited 33.15 90.28% 9.56% 0.16% 0.01 6.06% 48.42% 92.69%
+49 Equitas Small Finance Bank 31.34 86.76% 13.02% 0.21% 0.10 77.13% 28.51% 56.53%
+50 One Mobikwik Systems Limited 30.04 100.00% 0.00% 0.00% - 0.00% 0.00% 0.00%

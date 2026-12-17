@@ -1,0 +1,264 @@
+/// Holds all report measures, grouped in display folders: Volume, Reliability, Growth, Ranking.
+table _Measures
+	lineageTag: 492832f2-d5fe-4235-a7a7-cc2c4e6f6e1b
+
+	/// UPI payments sent, in millions, summed over the banks and months in context.
+	measure 'Total Volume (Mn)' = SUM ( fact_remitter_monthly[total_volume_mn] )
+		formatString: #,0.0
+		displayFolder: Volume
+		lineageTag: 11c1a42d-e7b8-40cd-8ea9-4d43796ef2e6
+
+	/// Payments that failed with a technical decline, in millions (volume x TD %).
+	measure 'Failed Payments (Mn)' = SUM ( fact_remitter_monthly[failed_txn_mn] )
+		formatString: #,0.0
+		displayFolder: Volume
+		lineageTag: 28168695-9487-49fa-b925-0b8f90b4ead4
+
+	/// Volume in the latest month that has data in the current filter context. Use on KPI cards instead of a multi-month total.
+	measure 'Latest Month Volume (Mn)' =
+			VAR _end = MAX ( fact_remitter_monthly[month_date] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _end ),
+			        CALCULATE ( [Total Volume (Mn)], REMOVEFILTERS ( dim_month ), dim_month[month_date] = _end )
+			    )
+		formatString: #,0.0
+		displayFolder: Volume
+		lineageTag: db417331-0b05-4041-9d92-b7db18d80d02
+
+	/// Volume (Mn) in the month before the latest month in context. On a monthly axis this is simply the previous month.
+	measure 'Volume Last Month' =
+			VAR _end = MAX ( fact_remitter_monthly[month_date] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _end ),
+			        CALCULATE ( [Total Volume (Mn)], REMOVEFILTERS ( dim_month ), dim_month[month_date] = EDATE ( _end, -1 ) )
+			    )
+		formatString: #,0.0
+		displayFolder: Volume
+		lineageTag: 56cf151b-ace2-4dfd-bf8f-b745268f9c04
+
+	/// Share of all top 50 remitter volume (every bank, all types) in the same months.
+	measure 'Share of Top 50 %' = DIVIDE ( [Total Volume (Mn)], CALCULATE ( [Total Volume (Mn)], REMOVEFILTERS ( dim_bank ) ) )
+		formatString: 0.00%
+		displayFolder: Volume
+		lineageTag: 57da0efc-7011-412e-9119-f50ca22791de
+
+	/// Number of distinct banks with data in context.
+	measure 'Bank Count' = DISTINCTCOUNT ( fact_remitter_monthly[bank_id] )
+		formatString: #,0
+		displayFolder: Volume
+		lineageTag: 566309f5-1983-46d8-b420-98bcbc415031
+
+	/// Number of banks with data in the latest month in context (the top-50 list for that month, after filters).
+	measure 'Banks Latest Month' =
+			VAR _end = MAX ( fact_remitter_monthly[month_date] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _end ),
+			        CALCULATE ( [Bank Count], REMOVEFILTERS ( dim_month ), dim_month[month_date] = _end )
+			    )
+		formatString: #,0
+		displayFolder: Volume
+		lineageTag: 7c1e2a90-5b3d-4f6e-9a21-3d8b4c6e0f12
+
+	/// Technical decline rate weighted by volume, so big banks count more. Equals failed payments / volume.
+	measure 'TD % Weighted' =
+			DIVIDE (
+			    SUMX ( fact_remitter_monthly, fact_remitter_monthly[total_volume_mn] * fact_remitter_monthly[td_pct] ),
+			    [Total Volume (Mn)]
+			) / 100
+		formatString: 0.00%
+		displayFolder: Reliability
+		lineageTag: 6407e7b3-4c19-49c2-9cee-18f93657ddf1
+
+	/// Volume-weighted TD % over the 6 months ending at the latest month in context.
+	measure 'TD % Rolling 6M' =
+			VAR _end = MAX ( fact_remitter_monthly[month_date] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _end ),
+			        CALCULATE ( [TD % Weighted], DATESINPERIOD ( dim_month[month_date], _end, -6, MONTH ) )
+			    )
+		formatString: 0.00%
+		displayFolder: Reliability
+		lineageTag: de0dd403-e6b9-4625-a6e3-d394e536acf6
+
+	/// Share of payments approved, weighted by volume.
+	measure 'Avg Approved %' =
+			DIVIDE (
+			    SUMX ( fact_remitter_monthly, fact_remitter_monthly[total_volume_mn] * fact_remitter_monthly[approved_pct] ),
+			    [Total Volume (Mn)]
+			) / 100
+		formatString: 0.00%
+		displayFolder: Reliability
+		lineageTag: 22337410-4838-4924-9a2c-2070542e002e
+
+	/// 0-100 reliability score (Jun-Nov 2026) from scorecard.csv: 60% TD, 25% debit reversal success, 15% TD trend. Average across banks in context.
+	measure 'Reliability Score' = AVERAGE ( scorecard[reliability_score] )
+		formatString: 0.0
+		displayFolder: Reliability
+		lineageTag: f6a0ae19-a828-47d6-b214-77984120d2f7
+
+	/// Number of spike bank-months (TD % more than 2x the bank's median of the previous 12 months).
+	measure 'Spike Count' = COUNTROWS ( spikes )
+		formatString: #,0
+		displayFolder: Reliability
+		lineageTag: 57d0169b-10c9-4f25-91df-12656b67054c
+
+	/// TD % Weighted shown only in spike months. Plot it as markers on top of the TD % line.
+	measure 'Spike TD %' = IF ( NOT ISEMPTY ( spikes ), [TD % Weighted] )
+		formatString: 0.00%
+		displayFolder: Reliability
+		lineageTag: 493c100a-6c0b-4bbc-8299-8bccc0f5c528
+
+	/// Latest month volume vs the month before.
+	measure 'MoM Growth %' =
+			VAR _prev = [Volume Last Month]
+			RETURN
+			    IF ( NOT ISBLANK ( _prev ), DIVIDE ( [Latest Month Volume (Mn)] - _prev, _prev ) )
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: Growth
+		lineageTag: d4b668b6-4784-4975-a0e3-19341edc339a
+
+	/// Volume in the selected months vs the same months a year earlier (forecast months excluded). Blank when there is no prior-year data.
+	measure 'Volume YoY %' =
+			VAR _cur = [Total Volume (Mn)]
+			VAR _prev =
+			    CALCULATE (
+			        [Total Volume (Mn)],
+			        SAMEPERIODLASTYEAR ( CALCULATETABLE ( VALUES ( dim_month[month_date] ), dim_month[is_forecast] = FALSE () ) )
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( _cur ) && NOT ISBLANK ( _prev ), DIVIDE ( _cur - _prev, _prev ) )
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: Growth
+		lineageTag: d352b91a-0337-4276-9177-087e253daca8
+
+	/// Holt-Winters 3-month volume forecast (top 10 banks). Also returns the last actual month so the forecast line joins the actual line.
+	measure 'Forecast Volume (Mn)' =
+			VAR _fc = SUM ( forecast[forecast_volume_mn] )
+			VAR _lastActual = CALCULATE ( MAX ( fact_remitter_monthly[month_date] ), REMOVEFILTERS ( dim_month ) )
+			VAR _hasForecast = NOT ISEMPTY ( CALCULATETABLE ( forecast, REMOVEFILTERS ( dim_month ) ) )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _fc ),
+			        _fc,
+			        IF ( _hasForecast && HASONEVALUE ( dim_month[month_date] ) && VALUES ( dim_month[month_date] ) = _lastActual, [Total Volume (Mn)] )
+			    )
+		formatString: #,0.0
+		displayFolder: Growth
+		lineageTag: edca6d2f-b320-4180-95fa-1e517574fb25
+
+	/// Rank by Reliability Score among all scored banks (1 = most reliable). Ties on the rounded score are broken by lower 6-month TD %, which matches scorecard.csv. Blank for unscored banks and totals.
+	measure 'Rank by Reliability' =
+			VAR _key = [Reliability Score] * 10000 - AVERAGE ( scorecard[td_6m_pct] )
+			RETURN
+			    IF (
+			        HASONEVALUE ( dim_bank[bank_name] ) && NOT ISBLANK ( [Reliability Score] ),
+			        RANKX (
+			            FILTER ( ALL ( dim_bank ), NOT ISBLANK ( [Reliability Score] ) ),
+			            [Reliability Score] * 10000 - CALCULATE ( AVERAGE ( scorecard[td_6m_pct] ) ),
+			            _key, DESC, SKIP
+			        )
+			    )
+		formatString: 0
+		displayFolder: Ranking
+		lineageTag: 0d65bce4-9643-47f3-83cc-4e74f1a213f3
+
+	/// Bank with the highest Reliability Score among the banks in context.
+	measure 'Best Bank' =
+			VAR _t = FILTER ( ADDCOLUMNS ( VALUES ( dim_bank[bank_name] ), "@s", [Reliability Score] ), NOT ISBLANK ( [@s] ) )
+			RETURN
+			    IF ( NOT ISEMPTY ( _t ), MAXX ( TOPN ( 1, _t, [@s], DESC, dim_bank[bank_name], ASC ), dim_bank[bank_name] ) )
+		displayFolder: Ranking
+		lineageTag: 00bd3ee3-aca0-42ed-b583-82a291d0c368
+
+	/// Bank with the lowest Reliability Score among the banks in context.
+	measure 'Worst Bank' =
+			VAR _t = FILTER ( ADDCOLUMNS ( VALUES ( dim_bank[bank_name] ), "@s", [Reliability Score] ), NOT ISBLANK ( [@s] ) )
+			RETURN
+			    IF ( NOT ISEMPTY ( _t ), MAXX ( TOPN ( 1, _t, [@s], ASC, dim_bank[bank_name], ASC ), dim_bank[bank_name] ) )
+		displayFolder: Ranking
+		lineageTag: f1fc439e-7142-45a2-a299-57ce7b4ef0f7
+
+	/// Dynamic subtitle for the Bank deep dive page: bank name, reliability rank and score.
+	measure 'Bank Headline' =
+			VAR _scored = COUNTROWS ( ALL ( scorecard ) )
+			VAR _r = [Rank by Reliability]
+			RETURN
+			    IF (
+			        HASONEVALUE ( dim_bank[bank_name] ),
+			        SELECTEDVALUE ( dim_bank[bank_name] )
+			            & IF (
+			                NOT ISBLANK ( _r ),
+			                "  ·  reliability rank " & _r & " of " & _scored & "  ·  score " & FORMAT ( [Reliability Score], "0.0" ) & "  ·  " & SELECTEDVALUE ( dim_bank[tier] ) & " tier",
+			                "  ·  not scored (needs all 6 months Jun-Nov 2026 in the top 50)"
+			            ),
+			        "Select one bank"
+			    )
+		displayFolder: Ranking
+		lineageTag: b56a5d4b-0367-44df-803b-02c111060078
+
+	/// Hex colour for the Reliability Score: teal 70+, amber 40-70, coral below 40. Used for field-value conditional formatting.
+	measure 'Score Colour' =
+			VAR s = [Reliability Score]
+			RETURN
+			    SWITCH ( TRUE (), ISBLANK ( s ), BLANK (), s >= 70, "#14B8A6", s >= 40, "#F59E0B", "#F43F5E" )
+		displayFolder: Reliability
+		lineageTag: 69dbff7b-4a89-4c70-b461-a49f3846f059
+
+	/// Rank of the bank by Total Volume (Mn) among the banks selected (1 = biggest sender).
+	measure 'Volume Rank' =
+			IF (
+			    HASONEVALUE ( dim_bank[bank_name] ) && NOT ISBLANK ( [Total Volume (Mn)] ),
+			    RANKX ( ALLSELECTED ( dim_bank[bank_name] ), [Total Volume (Mn)], , DESC )
+			)
+		formatString: 0
+		displayFolder: Ranking
+		lineageTag: e479344f-6427-4f8d-8cee-8b7ec1716995
+
+	/// Total Volume (Mn) for the 10 biggest senders only; blank for the rest, so a bar chart shows the top 10 without a Top N filter.
+	measure 'Top 10 Volume (Mn)' =
+			VAR r = [Volume Rank]
+			RETURN IF ( NOT ISBLANK ( r ) && r <= 10, [Total Volume (Mn)] )
+		formatString: #,0.0
+		displayFolder: Ranking
+		lineageTag: 954827ed-56e8-4d1d-8427-832ddfb97d3e
+
+	/// Reliability Score for the 10 most reliable banks only.
+	measure 'Top 10 Reliability Score' =
+			VAR r = [Rank by Reliability]
+			RETURN IF ( NOT ISBLANK ( r ) && r <= 10, [Reliability Score] )
+		formatString: 0.0
+		displayFolder: Ranking
+		lineageTag: 3abbb842-67e7-43c3-96dd-f6f256a51a99
+
+	/// Reliability Score for the 10 least reliable banks only.
+	measure 'Bottom 10 Reliability Score' =
+			VAR r = [Rank by Reliability]
+			VAR n = COUNTROWS ( ALL ( scorecard ) )
+			RETURN IF ( NOT ISBLANK ( r ) && r > n - 10, [Reliability Score] )
+		formatString: 0.0
+		displayFolder: Ranking
+		lineageTag: 92cba4c3-7286-4feb-8d0e-0cdf0a96e1bd
+
+	/// Spike Count ignoring any bank selection, for the 'banks spiking per month' chart.
+	measure 'Banks Spiking (All Banks)' = CALCULATE ( [Spike Count], REMOVEFILTERS ( dim_bank ) )
+		formatString: #,0
+		displayFolder: Reliability
+		lineageTag: f02b883b-1903-435e-9009-88d75ff7ae17
+
+	column x
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6d0f3c1e-2b7a-4c55-9a51-3f1e8a0c7b21
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [x]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "x", 0 )
+

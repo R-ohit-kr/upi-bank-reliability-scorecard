@@ -1,0 +1,21 @@
+model upi_reliability
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
+
+ref table fact_remitter_monthly
+ref table dim_bank
+ref table dim_month
+ref table scorecard
+ref table tiers
+ref table forecast
+ref table spikes
+ref table _Measures
+
+ref cultureInfo en-US
+

@@ -1,0 +1,63 @@
+/// Bank-months where TD % was more than 2x the bank's median of the previous 12 months (and at least 0.5%).
+table spikes
+	lineageTag: 08b7aed5-43be-4904-bcf3-8a41b12426bd
+
+	column month_date
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 5e8c23b9-c8b3-4675-b8ae-829a89a0f746
+		sourceColumn: month_date
+
+	column bank_name
+		dataType: string
+		isHidden
+		lineageTag: 41343207-7ce8-417e-8a6a-84197a3a0e92
+		sourceColumn: bank_name
+
+	column bank_type
+		dataType: string
+		isHidden
+		lineageTag: 264e5433-5882-4a10-9f5f-8df6ed93c4a8
+		sourceColumn: bank_type
+
+	column td_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 453077bb-a029-4651-9072-4d66ff9b6029
+		summarizeBy: none
+		sourceColumn: td_pct
+
+	column td_median_prev_12
+		dataType: double
+		formatString: 0.000
+		lineageTag: 84c774f5-e44d-4f85-8d2b-7affa6335272
+		summarizeBy: none
+		sourceColumn: td_median_prev_12
+
+	column times_normal
+		dataType: double
+		formatString: 0.0"x"
+		lineageTag: dc06dc99-1a65-41ad-87c1-8205d00a4d18
+		summarizeBy: none
+		sourceColumn: times_normal
+
+	column failed_txn_mn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 60cddb48-b5db-4758-bea9-2e79bf6d5a5d
+		sourceColumn: failed_txn_mn
+
+	partition spikes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\outputs\spikes.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"month_date", type date}, {"bank_name", type text}, {"bank_type", type text}, {"td_pct", type number},
+				        {"td_median_prev_12", type number}, {"times_normal", type number}, {"failed_txn_mn", type number}
+				    }, "en-US")
+				in
+				    Typed
+

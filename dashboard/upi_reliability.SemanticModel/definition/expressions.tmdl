@@ -1,0 +1,4 @@
+/// Root folder of the upi-scorecard project. Change this (Transform data > Edit parameters) if you move the project.
+expression ProjectFolder = "D:\projects\upi_scorecard\upi-scorecard-project\upi-scorecard" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 111a9972-bd6c-4465-a601-24a2d98b8608
+

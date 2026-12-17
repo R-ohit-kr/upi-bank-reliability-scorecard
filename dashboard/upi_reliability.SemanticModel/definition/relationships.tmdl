@@ -1,0 +1,32 @@
+relationship fact_bank
+	fromColumn: fact_remitter_monthly.bank_id
+	toColumn: dim_bank.bank_id
+
+relationship fact_month
+	fromColumn: fact_remitter_monthly.month_date
+	toColumn: dim_month.month_date
+
+relationship scorecard_bank
+	fromColumn: scorecard.bank_name
+	toColumn: dim_bank.bank_name
+
+relationship tiers_bank
+	fromColumn: tiers.bank_name
+	toColumn: dim_bank.bank_name
+
+relationship spikes_bank
+	fromColumn: spikes.bank_name
+	toColumn: dim_bank.bank_name
+
+relationship spikes_month
+	fromColumn: spikes.month_date
+	toColumn: dim_month.month_date
+
+relationship forecast_bank
+	fromColumn: forecast.bank_name
+	toColumn: dim_bank.bank_name
+
+relationship forecast_month
+	fromColumn: forecast.month_date
+	toColumn: dim_month.month_date
+

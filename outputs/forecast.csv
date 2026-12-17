@@ -1,0 +1,31 @@
+bank_name,month_date,forecast_volume_mn,holdout_mape_pct
+State Bank of India,2026-12-01,7368.9,0.78
+State Bank of India,2027-01-01,7414.4,0.78
+State Bank of India,2027-02-01,6986.7,0.78
+Bank of Baroda,2026-12-01,1956.3,1.88
+Bank of Baroda,2027-01-01,1982.3,1.88
+Bank of Baroda,2027-02-01,1880.4,1.88
+HDFC Bank,2026-12-01,1861.4,1.83
+HDFC Bank,2027-01-01,1852.2,1.83
+HDFC Bank,2027-02-01,1739.6,1.83
+Union Bank of India,2026-12-01,1719.4,0.85
+Union Bank of India,2027-01-01,1723.8,0.85
+Union Bank of India,2027-02-01,1637.8,0.85
+Punjab National Bank,2026-12-01,1679.2,5.02
+Punjab National Bank,2027-01-01,1705.0,5.02
+Punjab National Bank,2027-02-01,1619.0,5.02
+Canara Bank,2026-12-01,1393.8,1.38
+Canara Bank,2027-01-01,1406.3,1.38
+Canara Bank,2027-02-01,1333.0,1.38
+Kotak Mahindra Bank,2026-12-01,1301.1,1.77
+Kotak Mahindra Bank,2027-01-01,1311.5,1.77
+Kotak Mahindra Bank,2027-02-01,1233.0,1.77
+Axis Bank,2026-12-01,1236.9,3.52
+Axis Bank,2027-01-01,1176.5,3.52
+Axis Bank,2027-02-01,1096.2,3.52
+India Post Payments Bank,2026-12-01,1011.0,3.7
+India Post Payments Bank,2027-01-01,1062.6,3.7
+India Post Payments Bank,2027-02-01,980.3,3.7
+Indian Bank,2026-12-01,937.4,1.39
+Indian Bank,2027-01-01,947.1,1.39
+Indian Bank,2027-02-01,901.5,1.39

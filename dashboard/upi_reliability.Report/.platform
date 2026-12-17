@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "upi_reliability"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fd8cd281-9de6-4ce7-8a08-bd91b0f07cbd"
+  }
+}
